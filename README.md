@@ -20,3 +20,35 @@ To complete this project, your team should:
 
     Write a notebook that runs preprocessing and trains one or more deep learning models in order to predict the spam or ham nature of the sms
     State the achieved performance clearly
+
+## Results :
+
+### Model : TF-idf + LogisticRegression
+
+              precision    recall  f1-score   support
+
+           0       0.99      0.99      0.99       966
+           1       0.94      0.93      0.94       149
+
+    accuracy                           0.98      1115
+    macro avg      0.96      0.96      0.96      1115
+    weighted avg   0.98      0.98      0.98      1115
+
+### Model : Token + BERT
+
+    Epoch	Training Loss	Validation Loss	Accuracy	F1	   Precision     Recall
+    1	       No log	     0.044056	0.991928	0.969492	0.979452	0.959732
+    2	       0.046400	     0.049553	0.992825	0.972789	0.986207	0.959732
+    3	       0.046400	     0.051031	0.991928	0.969492	0.979452	0.959732
+
+### Model : Token + Distilbert
+
+    Step	Training Loss	Validation Loss	Accuracy	F1	Precision	Recall
+     100	      No log	    0.037020	0.992825	0.972973	0.979592	0.966443
+     200	      No log	    0.042922	0.993722	0.976109	0.993056	0.959732
+     300	      No log	    0.052514	0.990135	0.963211	0.960000	0.966443
+     400	      No log	    0.045507	0.992825	0.972789	0.986207	0.959732
+     500	      0.018000  	0.043396	0.993722	0.976271	0.986301	0.966443
+     600	      0.018000	    0.044621	0.994619	0.979592	0.993103	0.966443
+     700	      0.018000	    0.041759	0.993722	0.976271	0.986301	0.966443
+     800	      0.018000	    0.041118	0.994619	0.979592	0.993103	0.966443
